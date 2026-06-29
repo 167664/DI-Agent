@@ -4,15 +4,6 @@
 
 DI-Agent is the official repository for our upcoming work on domain-knowledge-informed intelligent diagnosis and health management. The complete codebase is being organized and will be released here soon.
 
-## Status
-
-This repository is currently a public placeholder for the forthcoming release.
-
-- Code: coming soon
-- Documentation: coming soon
-- Examples: coming soon
-- Reproducibility materials: coming soon
-
 ## TODO
 
 - Prompt templates

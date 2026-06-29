@@ -1,3 +1,0 @@
-# This file is intentionally minimal at the scaffold stage.
-# Dependencies will be completed when the full implementation is released.
-pytest>=8.0
