@@ -1,86 +1,40 @@
 # DI-Agent
 
-**Domain-Knowledge-Informed Agent for Bearing Health Management**
+**Coming soon.**
 
-This repository is a **public-facing scaffold** for the DI-Agent project described in the thesis *Large Language Model-Based Bearing Health Management System*.
+DI-Agent is the official repository for our upcoming work on domain-knowledge-informed intelligent diagnosis and health management. The complete codebase is being organized and will be released here soon.
 
-At the current stage, the thesis has **not yet been formally published**, and the complete implementation will be organized and released **after publication**. Therefore, this repository currently provides only the project structure, release notes, and documentation placeholders, rather than the full source code.
+## Status
 
-## Project Status
+This repository is currently a public placeholder for the forthcoming release.
 
-- Current status: repository scaffold prepared
-- Full implementation: to be released after paper/thesis publication
-- Included now: directory structure, documentation placeholders, and release plan
-- Not included now: full model code, prompts, training/inference scripts, or dataset files
+- Code: coming soon
+- Documentation: coming soon
+- Examples: coming soon
+- Reproducibility materials: coming soon
 
-## Planned Repository Structure
+## TODO
 
-```text
-DI-Agent/
-├── .github/
-│   └── workflows/
-│       └── ci.yml
-├── configs/
-│   └── README.md
-├── docs/
-│   ├── roadmap.md
-│   ├── release_plan.md
-│   └── citation.md
-├── examples/
-│   └── README.md
-├── src/
-│   └── di_agent/
-│       ├── __init__.py
-│       ├── agents/
-│       │   └── README.md
-│       ├── memory/
-│       │   └── README.md
-│       ├── reasoning/
-│       │   └── README.md
-│       ├── pipelines/
-│       │   └── README.md
-│       ├── prompts/
-│       │   └── README.md
-│       └── utils/
-│           └── README.md
-├── tests/
-│   └── test_placeholder.py
-├── .gitignore
-├── LICENSE.md
-├── pyproject.toml
-└── requirements.txt
-```
-
-## Release Note
-
-The current repository is intentionally lightweight. It is designed for:
-
-1. establishing the project identity of DI-Agent,
-2. documenting the intended module organization,
-3. supporting future public release after publication, and
-4. providing a citation/release entry for the thesis and related work.
-
-## Future Release Plan
-
-After publication, the repository is expected to be updated with:
-
-- core multi-agent orchestration code,
-- knowledge-data fusion reasoning modules,
-- adaptive method selection workflows,
-- prompt templates,
-- example inference scripts,
-- reproducibility instructions.
-
-See `docs/release_plan.md` for the staged release plan.
+- Prompt templates
+- Evaluation datasets
+- Complete project code
 
 ## Citation
 
-Please see `docs/citation.md` for the provisional citation text.
+If you find this project useful, please cite the related paper:
 
-## License
+```bibtex
+@article{diagent2026,
+  title   = {DI-Agent},
+  journal = {Reliability Engineering & System Safety},
+  year    = {2026},
+  note    = {Publication metadata coming soon},
+  url     = {https://www.sciencedirect.com/science/article/pii/S0951832026007428}
+}
+```
 
-A definitive open-source license will be selected and added when the public implementation is released.
+The citation metadata will be updated after the final bibliographic information is available from the publisher.
 
 ## Contact
 
-For academic communication, the corresponding project/thesis information can be described in the repository after publication.
+Please watch this repository for updates.
